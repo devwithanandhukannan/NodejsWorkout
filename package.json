@@ -1,0 +1,22 @@
+{
+  "name": "nodejs_tutorial",
+  "version": "1.0.0",
+  "description": "1. Step One     First make sure you have these Installed:     nodejs, MongoDB, npm packages(express,mongoose,bodyparser,nodemon(optional))     command to install     npm init -y",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^9.0.0",
+    "nodemon": "^3.1.11"
+  }
+}
